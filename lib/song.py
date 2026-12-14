@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 class Song:
     # Class attributes shared by every Song
     count = 0
